@@ -135,6 +135,31 @@ CONTENIDO_DECANTS = {
         "ideal_para": "Uso diario, primavera y verano — brunch, primeras citas, oficina.",
         "duracion": "5 a 7 horas en piel, estela discreta y fresca.",
     },
+    "Chanel|Coco Mademoiselle EDP": {
+        "slug": "chanel-coco-mademoiselle",
+        "meta_descripcion": (
+            "Decant de Coco Mademoiselle de Chanel (3ml, 5ml, 10ml), 100% original. "
+            "Floral chipre elegante y sofisticado — de la oficina a la noche. Envíos "
+            "a todo México desde Monterrey."
+        ),
+        "notas_salida": ["Bergamota", "Mandarina", "Azahar"],
+        "notas_corazon": ["Mimosa", "Jazmín", "Rosa"],
+        "notas_fondo": ["Haba tonka", "Pachulí", "Vetiver"],
+        "parrafos": [
+            "Coco Mademoiselle es uno de los perfumes más icónicos de Chanel, lanzado "
+            "en 2001 por el perfumista Jacques Polge como una interpretación moderna y "
+            "juvenil del espíritu de Coco Chanel. Abre con bergamota, mandarina y "
+            "azahar frescos, se despliega en un corazón floral de mimosa, jazmín y "
+            "rosa, y cierra en un fondo cálido de haba tonka, pachulí y vetiver.",
+
+            "Es una fragancia floral chipre elegante y versátil: suficientemente "
+            "sofisticada para la oficina o una cena, con el carácter necesario para "
+            "una salida de noche. Funciona bien todo el año, aunque luce "
+            "especialmente bien en otoño e invierno por su fondo cálido.",
+        ],
+        "ideal_para": "Oficina, cenas y salidas de noche — todo el año, mejor en otoño e invierno.",
+        "duracion": "6 a 8 horas en piel, buena proyección.",
+    },
     "Prada|Paradoxe Intense EDP": {
         "slug": "prada-paradoxe-intense",
         "meta_descripcion": (

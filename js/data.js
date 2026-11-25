@@ -241,6 +241,18 @@ const PERFUMES = [
     bestseller: true
   },
   {
+    casa: "Chanel",
+    nombre: "Coco Mademoiselle EDP",
+    slug: "chanel-coco-mademoiselle",
+    genero: "Femenino",
+    tier: "disenador",
+    imagen: "/imagenes/coco mademoiselle.webp",
+    alt: "Coco Mademoiselle",
+    notas: ["Bergamota", "Mandarina", "Azahar", "Mimosa", "Jazmín", "Rosa", "Haba tonka", "Pachulí", "Vetiver"],
+    precios: { "3ml": "$245", "5ml": "$375", "10ml": "$700" },
+    bestseller: false
+  },
+  {
     casa: "Prada",
     nombre: "Paradoxe Intense EDP",
     slug: "prada-paradoxe-intense",
