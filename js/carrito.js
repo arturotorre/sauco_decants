@@ -230,11 +230,12 @@ const CAMPOS_ENVIO = [
   { id: 'estado', grupo: 'donde', etiqueta: 'Estado', tipo: 'text', auto: 'address-level1', requerido: true },
   { id: 'referencias', grupo: 'donde', etiqueta: 'Referencias (opcional)', tipo: 'textarea', requerido: false, ayuda: 'Entre qué calles, color de la casa, etc.' },
   { id: 'nombre', grupo: 'quien', etiqueta: 'Nombre de quien recibe', tipo: 'text', auto: 'name', requerido: true },
-  { id: 'telefono', grupo: 'quien', etiqueta: 'Teléfono (10 dígitos)', tipo: 'tel', auto: 'tel-national', requerido: true, modo: 'numeric' }
+  { id: 'telefono', grupo: 'quien', etiqueta: 'Teléfono (10 dígitos)', tipo: 'tel', auto: 'tel-national', requerido: true, modo: 'numeric' },
+  { id: 'email', grupo: 'quien', etiqueta: 'Correo (opcional)', tipo: 'email', auto: 'email', requerido: false, ayuda: 'Para avisarte por correo del estado de tu paquete una vez hecho el envío.' }
 ];
 
 let carritoPaso = 'carrito'; // 'carrito' | 'envio' | 'enviado'
-let envio = { entrega: '', pago: '', nombre: '', telefono: '', calle: '', colonia: '', ciudad: '', estado: '', cp: '', referencias: '', fecha: '' };
+let envio = { entrega: '', pago: '', nombre: '', telefono: '', email: '', calle: '', colonia: '', ciudad: '', estado: '', cp: '', referencias: '', fecha: '' };
 // Zona de entrega local (regular/extendida), resuelta geocodificando la
 // dirección con Google Maps y revisando el mapa de cobertura real
 // (js/zonas-envio.js). "firma" es la dirección ya normalizada con la que se
@@ -571,6 +572,7 @@ function pasoEnviadoHTML() {
       <div><dt>Dirección</dt><dd>${escaparHTML(r.direccion || '')}</dd></div>
       <div><dt>Pago</dt><dd>${escaparHTML(p.pago)}</dd></div>
       ${r.fecha ? `<div><dt>Lo necesitas</dt><dd>${escaparHTML(r.fecha)} · te confirmamos si llega a tiempo</dd></div>` : ''}
+      ${r.email ? `<div><dt>Correo</dt><dd>${escaparHTML(r.email)}</dd></div>` : ''}
     </dl>
     <h3 class="pedido-subtitulo">Lo que sigue</h3>
     <ol class="pedido-pasos">
@@ -650,6 +652,7 @@ function validarEnvio() {
     else if (c.id === 'fecha' && envio.fecha && new Date(envio.fecha + 'T23:59:59') < new Date()) e.fecha = 'Elige una fecha de hoy en adelante.';
     else if (c.id === 'cp' && envio.cp && !/^\d{5}$/.test(envio.cp.replace(/\s/g, ''))) e.cp = 'El código postal tiene 5 dígitos.';
     else if (c.id === 'telefono' && envio.telefono && tel.length !== 10) e.telefono = 'El teléfono debe tener 10 dígitos, por ejemplo 81 1234 5678.';
+    else if (c.id === 'email' && envio.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(envio.email.trim())) e.email = 'Escribe un correo válido.';
   });
   if (!envio.pago) e.pago = 'Elige cómo prefieres pagar.';
   return e;
@@ -885,6 +888,7 @@ function mensajePedido(numeroPedido) {
     + '\n\nDatos de envío:'
     + `\nNombre: ${envio.nombre}`
     + `\nTeléfono: ${tel}`
+    + (envio.email ? `\nCorreo: ${envio.email.trim()}` : '')
     + `\nDirección: ${envio.calle}, col. ${envio.colonia}, C.P. ${envio.cp.replace(/\s/g, '')}, ${envio.ciudad}, ${envio.estado}`
     + (envio.referencias ? `\nReferencias: ${envio.referencias}` : '')
     + (envio.fecha ? `\n\nLo necesito para: ${fechaLegible(envio.fecha)}` : '');
@@ -925,7 +929,8 @@ function checkoutWhatsApp(form) {
       total: totalEstimadoTexto(envio.entrega),
       entrega: `${ENVIO[envio.entrega].etiqueta} · ${envioPedido(envio.entrega).texto}`,
       direccion: `${envio.calle}, col. ${envio.colonia}, C.P. ${envio.cp.replace(/\s/g, '')}, ${envio.ciudad}, ${envio.estado}`,
-      fecha: envio.fecha ? fechaLegible(envio.fecha) : ''
+      fecha: envio.fecha ? fechaLegible(envio.fecha) : '',
+      email: envio.email ? envio.email.trim() : ''
     }
   };
   guardarPedido();
