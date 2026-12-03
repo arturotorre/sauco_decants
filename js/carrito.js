@@ -930,7 +930,18 @@ function checkoutWhatsApp(form) {
   };
   guardarPedido();
   verCarritoSinPedido = false;
-  abrirWhatsApp(mensaje);
+
+  // Meta Pixel: el pedido ya está armado y a punto de mandarse por
+  // WhatsApp — este es el checkout real. Se dispara antes de abrirWhatsApp()
+  // con un pequeño retraso: si el navegador bloquea la ventana nueva,
+  // abrirWhatsApp() navega en la misma pestaña (window.location.href) y esa
+  // navegación podría cortar el envío del evento antes de que salga.
+  if (typeof fbq === 'function') {
+    fbq('track', 'InitiateCheckout', { value: calcularTotal(), currency: 'MXN' });
+    setTimeout(() => abrirWhatsApp(mensaje), 150);
+  } else {
+    abrirWhatsApp(mensaje);
+  }
   irAPaso('enviado');
 }
 

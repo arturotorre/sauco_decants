@@ -1,6 +1,25 @@
 // Render de tarjetas, filtro por género, portada y ruteo por hash.
 // Los datos viven en js/data.js (const PERFUMES).
 
+// ----- Meta Pixel (Facebook Pixel) -----
+// Código base oficial de Meta, cargado aquí porque main.js ya se incluye en
+// las 136 fichas de producto + index.html (137 páginas) — así no hay que
+// tocar cada HTML por separado. Reemplaza REEMPLAZA_CON_PIXEL_ID por el ID
+// real del Pixel antes de publicar. Dispara "PageView" en cada carga; el
+// evento de conversión "InitiateCheckout" se dispara aparte, justo antes de
+// redirigir a WhatsApp con el pedido armado (ver checkoutWhatsApp() en
+// js/carrito.js).
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'REEMPLAZA_CON_PIXEL_ID');
+fbq('track', 'PageView');
+
 function escaparTexto(t) {
   return String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
