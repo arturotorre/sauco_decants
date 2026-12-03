@@ -854,13 +854,21 @@ function generarNumeroPedido() {
 
 function abrirWhatsApp(mensaje) {
   const url = `https://wa.me/${CARRITO_WHATSAPP_NUMERO}?text=${encodeURIComponent(mensaje)}`;
-  // Si el navegador bloquea la ventana nueva, se abre en la misma pestaña
-  // para que el pedido nunca se pierda en silencio.
+  // window.open() debe llamarse síncrono, en la misma pila del clic/submit
+  // del usuario — si se retrasa (incluso con un setTimeout de unos ms), los
+  // navegadores dejan de reconocerlo como "pedido por el usuario" y lo
+  // bloquean siempre, cayendo al plan B de abajo en cada caso.
   // (Sin 'noopener' en las opciones: con él, window.open siempre devuelve
   // null y no se podría distinguir un bloqueo.)
   const ventana = window.open(url, '_blank');
-  if (ventana) ventana.opener = null;
-  else window.location.href = url;
+  if (ventana) {
+    ventana.opener = null;
+  } else {
+    // Bloqueado: aquí sí la pestaña actual va a navegar a WhatsApp, lo que
+    // puede cortar una petición de red en curso (como el evento del Pixel
+    // disparado justo antes) — se da un margen breve antes de navegar.
+    setTimeout(() => { window.location.href = url; }, 150);
+  }
 }
 
 function mensajePedido(numeroPedido) {
@@ -937,16 +945,14 @@ function checkoutWhatsApp(form) {
   verCarritoSinPedido = false;
 
   // Meta Pixel: el pedido ya está armado y a punto de mandarse por
-  // WhatsApp — este es el checkout real. Se dispara antes de abrirWhatsApp()
-  // con un pequeño retraso: si el navegador bloquea la ventana nueva,
-  // abrirWhatsApp() navega en la misma pestaña (window.location.href) y esa
-  // navegación podría cortar el envío del evento antes de que salga.
+  // WhatsApp — este es el checkout real. Se dispara justo antes de
+  // abrirWhatsApp(), en la misma pila síncrona del submit (ver el porqué en
+  // el comentario de abrirWhatsApp): así nunca rompe el gesto del usuario
+  // que esa función necesita para poder abrir la ventana nueva.
   if (typeof fbq === 'function') {
     fbq('track', 'InitiateCheckout', { value: calcularTotal(), currency: 'MXN' });
-    setTimeout(() => abrirWhatsApp(mensaje), 150);
-  } else {
-    abrirWhatsApp(mensaje);
   }
+  abrirWhatsApp(mensaje);
   irAPaso('enviado');
 }
 
