@@ -23,6 +23,18 @@ const PERFUMES = [
     bestseller: false
   },
   {
+    casa: "Xerjoff",
+    nombre: "Naxos EDP",
+    slug: "xerjoff-naxos",
+    genero: "Unisex",
+    tier: "nicho",
+    imagen: "/imagenes/naxos.webp",
+    alt: "Naxos",
+    notas: ["Bergamota", "Limón", "Lavanda", "Jazmín", "Canela", "Miel", "Cachemira", "Tabaco", "Haba tonka", "Vainilla"],
+    precios: { "3ml": "$280", "5ml": "$440", "10ml": "$844" },
+    bestseller: false
+  },
+  {
     casa: "Le Labo",
     nombre: "Santal 33 EDP",
     slug: "le-labo-santal-33",

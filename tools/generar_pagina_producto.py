@@ -34,6 +34,32 @@ DATA_JS = RAIZ / "js" / "data.js"
 # --- Contenido editorial curado a mano, un producto a la vez ------------
 # clave: "casa|nombre" tal como aparece en js/data.js (PERFUMES)
 CONTENIDO_DECANTS = {
+    "Xerjoff|Naxos EDP": {
+        "slug": "xerjoff-naxos",
+        "meta_descripcion": (
+            "Decant de Naxos de Xerjoff (3ml, 5ml, 10ml), 100% original. Gourmand "
+            "cálido de miel, canela y tabaco — de la colección 1861. Envíos a todo "
+            "México desde Monterrey."
+        ),
+        "notas_salida": ["Bergamota", "Limón", "Lavanda"],
+        "notas_corazon": ["Jazmín", "Canela", "Miel", "Cachemira"],
+        "notas_fondo": ["Tabaco", "Haba tonka", "Vainilla"],
+        "parrafos": [
+            "Naxos pertenece a la colección 1861 de Xerjoff, la línea que rinde "
+            "homenaje a las raíces italianas de la casa. Abre con bergamota, limón "
+            "y lavanda frescos, se despliega en un corazón goloso de jazmín, canela "
+            "y miel sobre un toque de cachemira, y cierra en un fondo cálido de "
+            "tabaco, haba tonka y vainilla.",
+
+            "Es una fragancia gourmand y envolvente, con la miel y el tabaco como "
+            "protagonistas — dulce sin llegar a empalagosa, con un carácter cálido "
+            "que luce mejor en otoño e invierno, aunque su apertura cítrica también "
+            "la hace funcionar en clima templado. Buena fijación y una estela que se "
+            "nota sin ser abrumadora.",
+        ],
+        "ideal_para": "Uso diario y salidas de noche — ideal en otoño e invierno.",
+        "duracion": "6 a 8 horas en piel, con buena proyección.",
+    },
     "Le Labo|Santal 33 EDP": {
         "slug": "le-labo-santal-33",
         "meta_descripcion": (
