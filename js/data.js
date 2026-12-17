@@ -7,6 +7,8 @@
 // bestseller: true marca los perfumes que aparecen en "Los más vendidos" de la portada
 // escala (opcional): tamaño relativo de la foto en las repisas de la portada
 //   (1 = normal). Úsalo cuando una foto se vea demasiado grande junto a las demás.
+// agotado: true lo muestra en el catálogo pero bloquea agregarlo al carrito
+//   (se ve "Temporalmente agotado" en vez de precio). Quítalo cuando vuelva a haber.
 
 const PERFUMES = [
   // ---- NICHO ----
@@ -56,7 +58,8 @@ const PERFUMES = [
     alt: "Another 13",
     notas: ["Pera", "Manzana", "Cítricos", "Jazmín", "Musgo", "Ámbar gris", "Almizcle"],
     precios: { "3ml": "$350", "5ml": "$554", "10ml": "$1,080" },
-    bestseller: false
+    bestseller: false,
+    agotado: true
   },
   {
     casa: "Francis Kurkdjian",
@@ -347,7 +350,8 @@ const PERFUMES = [
     alt: "Olympéa",
     notas: ["Flor de té verde", "Sal marina", "Pimienta blanca", "Vainilla", "Cachemir"],
     precios: { "3ml": "$130", "5ml": "$185", "10ml": "$324" },
-    bestseller: false
+    bestseller: false,
+    agotado: true
   },
   {
     casa: "Guerlain",
@@ -359,7 +363,8 @@ const PERFUMES = [
     alt: "Mon Guerlain",
     notas: ["Lavanda", "Bergamota", "Iris", "Jazmín sambac", "Rosa", "Vainilla", "Sándalo"],
     precios: { "3ml": "$130", "5ml": "$185", "10ml": "$330" },
-    bestseller: false
+    bestseller: false,
+    agotado: true
   },
   {
     casa: "Dolce & Gabbana",

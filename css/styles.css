@@ -521,6 +521,10 @@ a.fila-nombre:hover { text-decoration: underline; text-decoration-thickness: 1px
 .fila-medida-ml { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; }
 .fila-medida-precio { font-size: 15px; font-weight: 400; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
+/* Agotado: se sigue mostrando en el catálogo, pero no se puede agregar */
+.fila-agotado .fila-foto img { opacity: 0.5; }
+.fila-agotado-aviso { grid-column: 1 / -1; margin: 0; min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; border: 1px solid var(--linea); border-radius: 2px; background: var(--yeso); color: var(--tinta-suave); font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+
 /* Sin resultados */
 .sin-resultados { margin-top: 2rem; padding: 2rem 0; border-top: 1px solid var(--linea); }
 .sin-resultados-titulo { font-family: var(--f-display); font-size: 22px; font-weight: 500; overflow-wrap: anywhere; }
@@ -689,6 +693,7 @@ a.fila-nombre:hover { text-decoration: underline; text-decoration-thickness: 1px
 
 /* Botones de medida de la ficha: uso y atomizaciones */
 .ficha .ficha-medida { min-height: 72px; padding: 0.45rem 0.25rem; }
+.ficha .fila-agotado-aviso { min-height: 72px; font-size: 14px; }
 .ficha-medida-uso { font-size: 12px; font-weight: 500; color: var(--tinta-suave); letter-spacing: 0.01em; transition: color 0.2s; }
 .fila-medida:hover .ficha-medida-uso, .fila-medida.agregado .ficha-medida-uso { color: var(--yeso); }
 .ficha-medidas-nota { margin-top: 0.6rem; font-size: 13px; line-height: 1.45; color: var(--tinta-suave); }

@@ -108,6 +108,9 @@ function deshacerUltima() {
 }
 
 function agregarAlCarrito(perfume, tamano) {
+  // Candado de respaldo: aunque algún botón quedara sin deshabilitar, un
+  // perfume marcado "agotado" (js/data.js) nunca debe poder agregarse.
+  if (perfume.agotado) return;
   agregarItem({
     perfumeId: perfumeId(perfume),
     casa: perfume.casa,

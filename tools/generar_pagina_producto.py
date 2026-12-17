@@ -3570,7 +3570,10 @@ def tabla_notas_html(contenido):
 
 
 def medidas_html(perfume, nombre_mostrar):
-    """Tres botones de medida con precio; un toque agrega esa medida (js/carrito.js, .fila-medida)."""
+    """Tres botones de medida con precio; un toque agrega esa medida (js/carrito.js, .fila-medida).
+    Si está agotado, un solo aviso ocupa las tres columnas (igual que cardHTML en js/main.js)."""
+    if perfume.get("agotado"):
+        return '<p class="fila-agotado-aviso">Temporalmente agotado</p>'
     botones = []
     for ml in ("3ml", "5ml", "10ml"):
         n = ml.replace("ml", "")
@@ -3830,7 +3833,7 @@ def render_pagina(perfume, contenido, botella="", relacionados=""):
     <h1 class="ficha-titulo"><span class="ficha-casa">{casa}</span> <span class="ficha-nombre">{nombre_mostrar}</span></h1>
 
     <figure class="ficha-repisa">
-      <img src="{imagen_rel}" alt="{alt_img}" style="--escala:{perfume.get('escala', 1)}" onerror="this.style.visibility='hidden'">
+      <img src="{imagen_rel}" alt="{alt_img}" style="--escala:{perfume.get('escala', 1)}{'; opacity:.5' if perfume.get('agotado') else ''}" onerror="this.style.visibility='hidden'">
     </figure>
 
     <div class="ficha-compra">

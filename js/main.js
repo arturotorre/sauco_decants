@@ -37,16 +37,19 @@ function cardHTML(p) {
   const notas = p.notas.slice(0, 3).map((n, i) => i ? n.toLocaleLowerCase('es') : n).join(', ');
   const nombre = url ? `<a class="fila-nombre" href="${url}">${p.alt}</a>` : `<span class="fila-nombre">${p.alt}</span>`;
   // Cada medida es su propio botón: un toque agrega esa medida al carrito.
-  const medidas = ['3ml', '5ml', '10ml'].map(ml => {
-    const n = ml.replace('ml', '');
-    const precio = p.precios[ml];
-    return `<button type="button" class="fila-medida" data-casa="${p.casa}" data-nombre="${p.nombre}" data-ml="${ml}" aria-label="Agregar ${p.alt} de ${n} ml, ${precio || 'precio a confirmar'}, al carrito">
-        <span class="fila-medida-ml">${n}&nbsp;ml</span>
-        <span class="fila-medida-precio">${precio || 'A confirmar'}</span>
-      </button>`;
-  }).join('');
+  // Si está agotado, un solo aviso ocupa las tres columnas y no hay forma de agregarlo.
+  const medidas = p.agotado
+    ? `<p class="fila-agotado-aviso">Temporalmente agotado</p>`
+    : ['3ml', '5ml', '10ml'].map(ml => {
+        const n = ml.replace('ml', '');
+        const precio = p.precios[ml];
+        return `<button type="button" class="fila-medida" data-casa="${p.casa}" data-nombre="${p.nombre}" data-ml="${ml}" aria-label="Agregar ${p.alt} de ${n} ml, ${precio || 'precio a confirmar'}, al carrito">
+            <span class="fila-medida-ml">${n}&nbsp;ml</span>
+            <span class="fila-medida-precio">${precio || 'A confirmar'}</span>
+          </button>`;
+      }).join('');
   return `
-  <li class="fila fila-decant">
+  <li class="fila fila-decant${p.agotado ? ' fila-agotado' : ''}">
     ${fotoFilaHTML(p.imagen, `${p.casa} ${p.alt}, decant`, url)}
     <div class="fila-texto">
       <span class="fila-casa">${p.casa}</span>
