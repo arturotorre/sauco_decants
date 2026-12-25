@@ -45,7 +45,7 @@ const PERFUMES = [
     imagen: "/imagenes/santal 33.webp",
     alt: "Santal 33",
     notas: ["Cardamomo", "Iris", "Violeta", "Sándalo", "Cuero", "Almizcle", "Cedro"],
-    precios: { "3ml": "$350", "5ml": "$554", "10ml": "$1,080" },
+    precios: { "3ml": "$350", "5ml": "$600", "10ml": "$1,100" },
     bestseller: true
   },
   {
@@ -57,9 +57,21 @@ const PERFUMES = [
     imagen: "/imagenes/another 13.webp",
     alt: "Another 13",
     notas: ["Pera", "Manzana", "Cítricos", "Jazmín", "Musgo", "Ámbar gris", "Almizcle"],
-    precios: { "3ml": "$350", "5ml": "$554", "10ml": "$1,080" },
+    precios: { "3ml": "$350", "5ml": "$600", "10ml": "$1,100" },
     bestseller: false,
     agotado: true
+  },
+  {
+    casa: "Le Labo",
+    nombre: "Thé Noir 29 EDP",
+    slug: "le-labo-the-noir-29",
+    genero: "Unisex",
+    tier: "nicho",
+    imagen: "/imagenes/the noir 29.webp",
+    alt: "Thé Noir 29",
+    notas: ["Bergamota", "Higo", "Laurel", "Cedro", "Vetiver", "Almizcle", "Tabaco", "Heno"],
+    precios: { "3ml": "$350", "5ml": "$600", "10ml": "$1,100" },
+    bestseller: false
   },
   {
     casa: "Francis Kurkdjian",
@@ -70,7 +82,7 @@ const PERFUMES = [
     imagen: "/imagenes/baccarat rouge 540.webp",
     alt: "Baccarat Rouge 540",
     notas: ["Azafrán", "Jazmín", "Cedro ambarado", "Eritroxileno", "Almizcle"],
-    precios: { "3ml": "$490", "5ml": "$790", "10ml": "$1,390" },
+    precios: { "3ml": "$500", "5ml": "$800", "10ml": "$1,500" },
     bestseller: false
   },
   {
@@ -82,7 +94,7 @@ const PERFUMES = [
     imagen: "/imagenes/oud royal.webp",
     alt: "Oud Royal",
     notas: ["Azafrán", "Incienso", "Rosa", "Ámbar", "Sándalo", "Oud"],
-    precios: { "3ml": "$379", "5ml": "$607", "10ml": "$1,179" },
+    precios: { "3ml": "$380", "5ml": "$600", "10ml": "$1,100" },
     bestseller: false
   },
   {
@@ -94,7 +106,7 @@ const PERFUMES = [
     imagen: "/imagenes/black afgano.webp",
     alt: "Black Afgano",
     notas: ["Cannabis", "Azafrán", "Tabaco", "Café", "Oud", "Incienso", "Ámbar", "Vainilla"],
-    precios: { "3ml": "$570", "5ml": "$920", "10ml": "$1,800" },
+    precios: { "3ml": "$540", "5ml": "$900", "10ml": "$1,800" },
     bestseller: false
   },
   {
@@ -106,7 +118,7 @@ const PERFUMES = [
     imagen: "/imagenes/tonka 25.webp",
     alt: "Tonka 25",
     notas: ["Flor de azahar", "Cedro", "Estoraque", "Haba tonka", "Almizcle", "Vainilla"],
-    precios: { "3ml": "$350", "5ml": "$554", "10ml": "$1,080" },
+    precios: { "3ml": "$350", "5ml": "$600", "10ml": "$1,100" },
     bestseller: false
   },
   {
@@ -118,7 +130,7 @@ const PERFUMES = [
     imagen: "/imagenes/black phantom.webp",
     alt: "Black Phantom Memento Mori",
     notas: ["Ron", "Café", "Vetiver", "Ámbar", "Caña de azúcar", "Sándalo"],
-    precios: { "3ml": "$542", "5ml": "$875", "10ml": "$1,708" },
+    precios: { "3ml": "$420", "5ml": "$700", "10ml": "$1,400" },
     bestseller: false
   },
 
@@ -132,7 +144,7 @@ const PERFUMES = [
     imagen: "/imagenes/replica by the fireplace.webp",
     alt: "By the Fireplace",
     notas: ["Clavo", "Pimienta rosa", "Castaña", "Madera de guayaco", "Vainilla"],
-    precios: { "3ml": "$140", "5ml": "$200", "10ml": "$360" },
+    precios: { "3ml": "$190", "5ml": "$300", "10ml": "$540" },
     bestseller: false
   },
   {
@@ -144,7 +156,7 @@ const PERFUMES = [
     imagen: "/imagenes/autumn vibes.webp",
     alt: "Autumn Vibes",
     notas: ["Cardamomo", "Pimienta rosa", "Nuez moscada", "Semillas de zanahoria", "Arce", "Cedro", "Musgo"],
-    precios: { "3ml": "$150", "5ml": "$210", "10ml": "$375" },
+    precios: { "3ml": "$190", "5ml": "$300", "10ml": "$540" },
     bestseller: false
   },
   {
@@ -156,7 +168,7 @@ const PERFUMES = [
     imagen: "/imagenes/burberry her.webp",
     alt: "Burberry Her",
     notas: ["Zarzamora", "Arándano", "Frambuesa", "Jazmín", "Violeta", "Ámbar seco", "Almizcle"],
-    precios: { "3ml": "$156", "5ml": "$235", "10ml": "$425" },
+    precios: { "3ml": "$170", "5ml": "$240", "10ml": "$430" },
     bestseller: false
   },
   {
@@ -168,7 +180,7 @@ const PERFUMES = [
     imagen: "/imagenes/imagination.webp",
     alt: "Imagination",
     notas: ["Ambroxan", "Té negro", "Cedro", "Vainilla", "Iris"],
-    precios: { "3ml": "$330", "5ml": "$530", "10ml": "$991" },
+    precios: { "3ml": "$330", "5ml": "$530", "10ml": "$990" },
     bestseller: false
   },
   {
@@ -180,7 +192,7 @@ const PERFUMES = [
     imagen: "/imagenes/limmensité.webp",
     alt: "L'Immensité",
     notas: ["Jengibre", "Cardamomo", "Madera de haya", "Ambroxan", "Almizcle"],
-    precios: { "3ml": "$330", "5ml": "$530", "10ml": "$991" },
+    precios: { "3ml": "$330", "5ml": "$530", "10ml": "$990" },
     bestseller: false
   },
   {
@@ -204,7 +216,7 @@ const PERFUMES = [
     imagen: "/imagenes/ombre leather.webp",
     alt: "Ombré Leather",
     notas: ["Cardamomo", "Jazmín", "Cuero", "Patchouli", "Ámbar", "Musgo de roble"],
-    precios: { "3ml": "$226", "5ml": "$349", "10ml": "$657" },
+    precios: { "3ml": "$240", "5ml": "$360", "10ml": "$700" },
     bestseller: false
   },
   {
@@ -216,7 +228,7 @@ const PERFUMES = [
     imagen: "/imagenes/bleu de chanel.webp",
     alt: "Bleu de Chanel",
     notas: ["Limón", "Menta", "Jengibre", "Jazmín", "Incienso", "Sándalo", "Cedro"],
-    precios: { "3ml": "$225", "5ml": "$350", "10ml": "$650" },
+    precios: { "3ml": "$250", "5ml": "$370", "10ml": "$670" },
     bestseller: false
   },
   {
@@ -228,7 +240,7 @@ const PERFUMES = [
     imagen: "/imagenes/libre.webp",
     alt: "Libre",
     notas: ["Lavanda", "Mandarina", "Vainilla", "Almizcle blanco", "Cedro"],
-    precios: { "3ml": "$176", "5ml": "$266", "10ml": "$495" },
+    precios: { "3ml": "$180", "5ml": "$270", "10ml": "$500" },
     bestseller: false
   },
   {
@@ -240,7 +252,7 @@ const PERFUMES = [
     imagen: "/imagenes/born in roma intense.webp",
     alt: "Born in Roma Intense",
     notas: ["Vainilla bourbon", "Lavanda", "Vetiver", "Madera ambarada"],
-    precios: { "3ml": "$175", "5ml": "$260", "10ml": "$475" },
+    precios: { "3ml": "$190", "5ml": "$270", "10ml": "$500" },
     bestseller: true
   },
   {
@@ -277,7 +289,7 @@ const PERFUMES = [
     alt: "Paradoxe",
     escala: 0.62,
     notas: ["Neroli", "Flor de azahar", "Almizcle blanco", "Sándalo", "Ámbar"],
-    precios: { "3ml": "$170", "5ml": "$250", "10ml": "$458" },
+    precios: { "3ml": "$200", "5ml": "$300", "10ml": "$550" },
     bestseller: true
   },
   {
@@ -301,7 +313,7 @@ const PERFUMES = [
     imagen: "/imagenes/y edp.webp",
     alt: "Y EDP",
     notas: ["Manzana", "Jengibre", "Bergamota", "Salvia", "Haba tonka", "Cedro"],
-    precios: { "3ml": "$150", "5ml": "$220", "10ml": "$395" },
+    precios: { "3ml": "$170", "5ml": "$240", "10ml": "$430" },
     bestseller: false
   },
   {
@@ -313,7 +325,7 @@ const PERFUMES = [
     imagen: "/imagenes/acqua di gio profondo.webp",
     alt: "Acqua di Gio",
     notas: ["Bergamota", "Menta acuática", "Lavanda marina", "Patchouli", "Almizcle"],
-    precios: { "3ml": "$140", "5ml": "$210", "10ml": "$361" },
+    precios: { "3ml": "$180", "5ml": "$250", "10ml": "$400" },
     bestseller: false
   },
   {
@@ -325,7 +337,7 @@ const PERFUMES = [
     imagen: "/imagenes/la vie est belle.webp",
     alt: "La Vie Est Belle",
     notas: ["Iris", "Jazmín", "Praline", "Vainilla", "Patchouli", "Gourmand"],
-    precios: { "3ml": "$150", "5ml": "$220", "10ml": "$386" },
+    precios: { "3ml": "$180", "5ml": "$250", "10ml": "$400" },
     bestseller: false
   },
   {
@@ -362,7 +374,7 @@ const PERFUMES = [
     imagen: "/imagenes/mon guerlain.webp",
     alt: "Mon Guerlain",
     notas: ["Lavanda", "Bergamota", "Iris", "Jazmín sambac", "Rosa", "Vainilla", "Sándalo"],
-    precios: { "3ml": "$130", "5ml": "$185", "10ml": "$330" },
+    precios: { "3ml": "$170", "5ml": "$230", "10ml": "$380" },
     bestseller: false,
     agotado: true
   },
@@ -375,7 +387,7 @@ const PERFUMES = [
     imagen: "/imagenes/light blue.webp",
     alt: "Light Blue",
     notas: ["Limón siciliano", "Manzana verde", "Campanilla", "Rosa blanca", "Bambú", "Ámbar", "Almizcle"],
-    precios: { "3ml": "$92", "5ml": "$130", "10ml": "$210" },
+    precios: { "3ml": "$100", "5ml": "$150", "10ml": "$220" },
     bestseller: false
   },
   {
@@ -387,7 +399,7 @@ const PERFUMES = [
     imagen: "/imagenes/ck one.webp",
     alt: "CK One",
     notas: ["Limón", "Bergamota", "Piña", "Muguete", "Jazmín", "Violeta", "Almizcle", "Cedro", "Ámbar"],
-    precios: { "3ml": "$57", "5ml": "$67", "10ml": "$92" },
+    precios: { "3ml": "$100", "5ml": "$150", "10ml": "$200" },
     bestseller: false
   },
   {
@@ -399,7 +411,7 @@ const PERFUMES = [
     imagen: "/imagenes/lacoste red.webp",
     alt: "Lacoste Red",
     notas: ["Manzana", "Cedro", "Pino", "Jazmín", "Patchouli", "Vetiver"],
-    precios: { "3ml": "$94", "5ml": "$129", "10ml": "$217" },
+    precios: { "3ml": "$140", "5ml": "$200", "10ml": "$320" },
     bestseller: false
   },
   {
@@ -411,7 +423,7 @@ const PERFUMES = [
     imagen: "/imagenes/light blue pour homme.webp",
     alt: "Light Blue Pour Homme",
     notas: ["Limón", "Romero", "Pachulí"],
-    precios: { "3ml": "$92", "5ml": "$130", "10ml": "$210" },
+    precios: { "3ml": "$100", "5ml": "$150", "10ml": "$220" },
     bestseller: false
   },
   {
@@ -423,7 +435,7 @@ const PERFUMES = [
     imagen: "/imagenes/le beau le parfum.webp",
     alt: "Le Beau Le Parfum",
     notas: ["Piña", "Iris", "Jengibre", "Coco", "Haba tonka", "Sándalo", "Ámbar"],
-    precios: { "3ml": "$120", "5ml": "$170", "10ml": "$295" },
+    precios: { "3ml": "$170", "5ml": "$230", "10ml": "$400" },
     bestseller: false
   },
   {
@@ -435,7 +447,7 @@ const PERFUMES = [
     imagen: "/imagenes/good girl blush.webp",
     alt: "Good Girl Blush",
     notas: ["Lychee", "Pimienta rosa", "Peonía", "Rosa", "Sándalo", "Almizcle blanco"],
-    precios: { "3ml": "$170", "5ml": "$255", "10ml": "$466" },
+    precios: { "3ml": "$220", "5ml": "$320", "10ml": "$580" },
     bestseller: false
   }
 ];

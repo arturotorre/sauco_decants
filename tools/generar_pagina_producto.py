@@ -86,6 +86,32 @@ CONTENIDO_DECANTS = {
         "ideal_para": "Uso diario, citas y salidas nocturnas — todo el año, especialmente otoño e invierno.",
         "duracion": "6 a 8 horas en piel, con estela moderada.",
     },
+    "Le Labo|Thé Noir 29 EDP": {
+        "slug": "le-labo-the-noir-29",
+        "meta_descripcion": (
+            "Decant de Thé Noir 29 de Le Labo (3ml, 5ml, 10ml), 100% original. "
+            "Amaderado con higo, tabaco y heno — cálido, seco y unisex. Envíos a "
+            "todo México desde Monterrey."
+        ),
+        "notas_salida": ["Bergamota", "Higo", "Laurel"],
+        "notas_corazon": ["Cedro", "Vetiver", "Almizcle"],
+        "notas_fondo": ["Tabaco", "Heno"],
+        "parrafos": [
+            "Thé Noir 29 es una de las fragancias de la línea original de Le Labo, "
+            "lanzada en 2015 por el perfumista Frank Voelkl. Abre con bergamota, "
+            "higo y laurel frescos, se asienta en un corazón amaderado de cedro, "
+            "vetiver y almizcle, y cierra en un fondo seco de tabaco y heno — pese "
+            "al nombre, el té negro queda más como una sombra en el fondo que como "
+            "protagonista.",
+
+            "Es una fragancia unisex, cálida y terrosa, con un carácter más seco y "
+            "discreto que Santal 33 — funciona bien todo el año y es una buena "
+            "puerta de entrada al nicho para quien busca algo amaderado sin ser "
+            "dulce ni abrumador.",
+        ],
+        "ideal_para": "Uso diario, todo el año — amaderado seco y discreto.",
+        "duracion": "6 a 8 horas en piel, con estela moderada.",
+    },
     "Le Labo|Another 13 EDP": {
         "slug": "le-labo-another-13",
         "meta_descripcion": (
