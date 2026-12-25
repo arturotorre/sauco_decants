@@ -58,8 +58,7 @@ const PERFUMES = [
     alt: "Another 13",
     notas: ["Pera", "Manzana", "Cítricos", "Jazmín", "Musgo", "Ámbar gris", "Almizcle"],
     precios: { "3ml": "$350", "5ml": "$600", "10ml": "$1,100" },
-    bestseller: false,
-    agotado: true
+    bestseller: false
   },
   {
     casa: "Le Labo",
@@ -338,7 +337,8 @@ const PERFUMES = [
     alt: "Acqua di Gio",
     notas: ["Bergamota", "Menta acuática", "Lavanda marina", "Patchouli", "Almizcle"],
     precios: { "3ml": "$180", "5ml": "$250", "10ml": "$400" },
-    bestseller: false
+    bestseller: false,
+    agotado: true
   },
   {
     casa: "Lancôme",
