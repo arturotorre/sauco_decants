@@ -934,6 +934,54 @@ CONTENIDO_DECANTS = {
         "ideal_para": "Todo el año, uso diario — oficina y salidas casuales.",
         "duracion": "6 a 8 horas en piel.",
     },
+    "YSL|Black Opium EDP": {
+        "slug": "ysl-black-opium",
+        "meta_descripcion": (
+            "Decant de Black Opium de Yves Saint Laurent (3ml, 5ml, 10ml), "
+            "100% original. Gourmand oriental de café y vainilla — adictivo "
+            "y pensado para la noche. Envíos a todo México desde Monterrey."
+        ),
+        "notas_salida": ["Pimienta rosa", "Flor de azahar", "Pera"],
+        "notas_corazon": ["Café", "Jazmín"],
+        "notas_fondo": ["Vainilla", "Pachulí", "Cedro"],
+        "parrafos": [
+            "Black Opium, lanzada por Yves Saint Laurent en 2014, reinventa "
+            "el aroma del café como un acorde seductor y adictivo. Abre con "
+            "pimienta rosa, flor de azahar y pera, se despliega en un "
+            "corazón de café y jazmín, y cierra en un fondo gourmand de "
+            "vainilla, pachulí y cedro.",
+
+            "Es una fragancia oriental gourmand intensa y adictiva, pensada "
+            "sobre todo para la noche — ideal para salidas y ocasiones "
+            "donde se busca dejar una estela notable y memorable.",
+        ],
+        "ideal_para": "Salidas nocturnas — otoño e invierno.",
+        "duracion": "8 a 10 horas en piel, con muy buena proyección.",
+    },
+    "Carolina Herrera|La Bomba EDP": {
+        "slug": "carolina-herrera-la-bomba",
+        "meta_descripcion": (
+            "Decant de La Bomba de Carolina Herrera (3ml, 5ml, 10ml), 100% "
+            "original. Floral afrutado alegre — pitahaya, peonía cereza y "
+            "vainilla solar. Envíos a todo México desde Monterrey."
+        ),
+        "notas_salida": ["Pitahaya"],
+        "notas_corazon": ["Peonía cereza", "Frangipani rojo"],
+        "notas_fondo": ["Vainilla solar"],
+        "parrafos": [
+            "La Bomba es una fragancia floral afrutada de Carolina Herrera "
+            "contenida en un icónico frasco en forma de mariposa. Abre con "
+            "pitahaya jugosa, se suaviza en un corazón de peonía cereza y "
+            "frangipani rojo, y cierra en un fondo cálido de vainilla "
+            "solar.",
+
+            "Es una fragancia alegre, dulce y luminosa, ideal para el día a "
+            "día — perfecta para primavera y verano, con un carácter "
+            "juvenil y fácil de llevar.",
+        ],
+        "ideal_para": "Uso diario, primavera y verano — juvenil y alegre.",
+        "duracion": "6 a 8 horas en piel.",
+    },
 }
 
 # --- Contenido editorial para Perfumes completos (botella completa) -----

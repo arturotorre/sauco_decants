@@ -317,6 +317,18 @@ const PERFUMES = [
     bestseller: false
   },
   {
+    casa: "YSL",
+    nombre: "Black Opium EDP",
+    slug: "ysl-black-opium",
+    genero: "Femenino",
+    tier: "disenador",
+    imagen: "/imagenes/black opium.webp",
+    alt: "Black Opium",
+    notas: ["Pimienta rosa", "Flor de azahar", "Pera", "Café", "Jazmín", "Vainilla", "Pachulí", "Cedro"],
+    precios: { "3ml": "$180", "5ml": "$270", "10ml": "$500" },
+    bestseller: false
+  },
+  {
     casa: "Armani",
     nombre: "Acqua di Gio Profondo EDP",
     slug: "armani-acqua-di-gio-profondo",
@@ -448,6 +460,18 @@ const PERFUMES = [
     alt: "Good Girl Blush",
     notas: ["Lychee", "Pimienta rosa", "Peonía", "Rosa", "Sándalo", "Almizcle blanco"],
     precios: { "3ml": "$220", "5ml": "$320", "10ml": "$580" },
+    bestseller: false
+  },
+  {
+    casa: "Carolina Herrera",
+    nombre: "La Bomba EDP",
+    slug: "carolina-herrera-la-bomba",
+    genero: "Femenino",
+    tier: "disenador",
+    imagen: "/imagenes/la bomba.webp",
+    alt: "La Bomba",
+    notas: ["Pitahaya", "Peonía cereza", "Frangipani rojo", "Vainilla solar"],
+    precios: { "3ml": "$200", "5ml": "$300", "10ml": "$550" },
     bestseller: false
   }
 ];

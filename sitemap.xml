@@ -31,6 +31,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://saucodecants.com/decants/carolina-herrera-la-bomba/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://saucodecants.com/decants/chanel-bleu-de-chanel/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -172,6 +177,11 @@
   </url>
   <url>
     <loc>https://saucodecants.com/decants/xerjoff-naxos/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://saucodecants.com/decants/ysl-black-opium/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
